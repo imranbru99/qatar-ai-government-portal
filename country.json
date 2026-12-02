@@ -1,0 +1,420 @@
+{
+  "name": "Qatar",
+  "slug": "qatar",
+  "iso2": "QA",
+  "accent": "#8A1538",
+  "capital": "Doha",
+  "officialName": "State of Qatar",
+  "tagline": "Doha desks for the Emir's Council of Ministers and Hukoomi",
+  "population": "About 3 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Arabic",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names Emir Tamim and Prime Minister Mohammed bin Abdulrahman",
+    "Uses Public Health, Education and Higher Education, Interior and the Municipality",
+    "Routes by municipality, from Doha and Al Rayyan to Al Wakrah and Al Khor"
+  ],
+  "priorityServices": [
+    "public-health",
+    "education",
+    "finance",
+    "interior",
+    "municipality",
+    "social-family"
+  ],
+  "nationalFocus": "Hukoomi requests into the ministries and municipalities that actually hold the record.",
+  "geo": {
+    "levels": [
+      "Municipality",
+      "Zone",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Doha",
+        "districts": [
+          {
+            "name": "Zone 1",
+            "areas": [
+              "Al Jasrah",
+              "Al Bidda"
+            ]
+          },
+          {
+            "name": "Zone 24",
+            "areas": [
+              "Al Sadd",
+              "Al Mirqab"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Al Rayyan",
+        "districts": [
+          {
+            "name": "Zone 51",
+            "areas": [
+              "Al Rayyan",
+              "Muaither"
+            ]
+          },
+          {
+            "name": "Zone 55",
+            "areas": [
+              "Ain Khaled",
+              "Abu Hamour"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Al Wakrah",
+        "districts": [
+          {
+            "name": "Al Wakrah",
+            "areas": [
+              "Al Wakrah",
+              "Al Wukair"
+            ]
+          },
+          {
+            "name": "Mesaieed",
+            "areas": [
+              "Mesaieed",
+              "Sealine"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Al Khor",
+        "districts": [
+          {
+            "name": "Al Khor",
+            "areas": [
+              "Al Khor",
+              "Al Thakira"
+            ]
+          },
+          {
+            "name": "Al Dhakira",
+            "areas": [
+              "Al Dhakira",
+              "Simaisma"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Hereditary emirate. The Emir is head of state. The Prime Minister chairs the Council of Ministers.",
+  "executive": "Emir Tamim bin Hamad Al Thani is head of state. Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani is Prime Minister and Minister of Foreign Affairs. Checked 2 December 2026.",
+  "repoDescription": "Qatar citizen desk for the Council of Ministers and Hukoomi, including the Ministry of Public Health, the Ministry of Education and Higher Education, and the Ministry of Interior.",
+  "sources": [
+    "https://www.gco.gov.qa/en/",
+    "https://hukoomi.gov.qa/"
+  ],
+  "ministries": [
+    {
+      "slug": "public-health",
+      "name": "Ministry of Public Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Public Health regulates Hamad Medical Corporation and Primary Health Care Corporation services and the health card used there.",
+      "services": [
+        {
+          "name": "Health-card request",
+          "description": "Ask for a health card at a Primary Health Care Corporation centre in your municipality."
+        },
+        {
+          "name": "Specialist referral",
+          "description": "Ask the health centre for a referral into Hamad Medical Corporation."
+        },
+        {
+          "name": "Immunisation record",
+          "description": "Ask the health centre for the immunisation record on the health card."
+        }
+      ],
+      "commonIssues": [
+        "Card still registered in another health centre",
+        "Referral has no centre number",
+        "Dose given abroad is missing"
+      ],
+      "documentTips": [
+        "Bring the Qatar ID.",
+        "The hospital looks for that number and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a health card",
+          "steps": [
+            {
+              "title": "Name the health centre",
+              "body": "Doha and Al Wakrah are not the same centre."
+            },
+            {
+              "title": "Keep the referral",
+              "body": "An unsigned slip is not an appointment."
+            },
+            {
+              "title": "Bring the Qatar ID",
+              "body": "A verbal list is not written on without identity."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Higher Education",
+      "icon": "GraduationCap",
+      "description": "The ministry for government schools, scholarships and higher-education recognition.",
+      "services": [
+        {
+          "name": "Government-school place",
+          "description": "Apply for a place in a government school through the ministry for your municipality."
+        },
+        {
+          "name": "Certificate attestation",
+          "description": "Ask the ministry to attest a school certificate."
+        },
+        {
+          "name": "Scholarship status",
+          "description": "Check a scholarship file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the zone is outside its map",
+        "Certificate name differs from the Qatar ID",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The Qatar ID and the child's documents are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a government-school place",
+          "steps": [
+            {
+              "title": "Name the zone",
+              "body": "Al Sadd and Al Rayyan are different school maps."
+            },
+            {
+              "title": "Match the Qatar ID",
+              "body": "Two spellings cause the attestation to be returned."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance handles the state budget and the tax papers businesses are asked to hold.",
+      "services": [
+        {
+          "name": "Tax-registration update",
+          "description": "Update a tax registration when a business changes municipality."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a finance clearance a government contract office has asked for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a finance receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Registration still shows the old zone",
+        "Clearance older than the office allows",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the commercial registration and the Qatar ID.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a tax registration",
+          "steps": [
+            {
+              "title": "Change the zone",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A trade name can match more than one file."
+            },
+            {
+              "title": "Give the month",
+              "body": "The office will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior issues the Qatar ID and residency documents and handles the traffic and security papers that start there.",
+      "services": [
+        {
+          "name": "Qatar ID renewal",
+          "description": "Renew a Qatar ID through the interior services."
+        },
+        {
+          "name": "Residency-file enquiry",
+          "description": "Ask about a residency file for a sponsored resident."
+        },
+        {
+          "name": "Traffic-record question",
+          "description": "Ask about a vehicle or licence record held by the interior traffic side."
+        }
+      ],
+      "commonIssues": [
+        "Renewal blocked because the residency file is expired",
+        "File number not recognised",
+        "Record still in a previous owner's name"
+      ],
+      "documentTips": [
+        "Sort the residency file first if the service says so.",
+        "Quote the file number and the passport number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a Qatar ID",
+          "steps": [
+            {
+              "title": "Check the residency",
+              "body": "The ID follows that file."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            },
+            {
+              "title": "Use both IDs",
+              "body": "A payment alone does not transfer the name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "municipality",
+      "name": "Ministry of Municipality",
+      "icon": "Building2",
+      "description": "The Ministry of Municipality handles municipal planning, land and the local services of Doha, Al Rayyan, Al Wakrah and the other municipalities.",
+      "services": [
+        {
+          "name": "Planning-permit status",
+          "description": "Ask about a planning file already lodged for a plot."
+        },
+        {
+          "name": "Land-record enquiry",
+          "description": "Ask the municipality what a land record shows for a plot."
+        },
+        {
+          "name": "Civic-service complaint",
+          "description": "Report a municipal service failure in a zone."
+        }
+      ],
+      "commonIssues": [
+        "Status request missing the pin or plot number",
+        "Record still in a previous owner's name",
+        "Complaint has no zone"
+      ],
+      "documentTips": [
+        "Quote the plot number and the municipality.",
+        "Bring the Qatar ID and any allocation letter."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a municipal planning file",
+          "steps": [
+            {
+              "title": "Quote the plot",
+              "body": "A zone nickname can match more than one plot."
+            },
+            {
+              "title": "Quote the plot number",
+              "body": "A district nickname is not the plot."
+            },
+            {
+              "title": "Name the zone",
+              "body": "A city name alone will not dispatch a crew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-family",
+      "name": "Ministry of Social Development and Family",
+      "icon": "HandHeart",
+      "description": "The ministry for social-development assistance and family programmes, separate from the health card.",
+      "services": [
+        {
+          "name": "Social-assistance application",
+          "description": "Apply for social assistance through the ministry for your municipality."
+        },
+        {
+          "name": "Family-counselling request",
+          "description": "Ask for a family-counselling appointment."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed assistance payment."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family Qatar IDs",
+        "Appointment offered in the wrong municipality",
+        "Complaint has no identity number and no month"
+      ],
+      "documentTips": [
+        "Every person you list needs an identity document.",
+        "Say which municipality you live in."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Name the municipality",
+              "body": "Doha and Al Khor do not share one diary."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
